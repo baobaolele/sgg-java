@@ -9,6 +9,7 @@
   <modules>
     <module>basic-learn</module>
     <module>jvm-learn</module>
+    <module>thread-learn</module>
   </modules>
   <url>http://maven.apache.org</url>
   <properties>
